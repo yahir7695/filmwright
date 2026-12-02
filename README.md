@@ -1,6 +1,6 @@
 # 🎬 filmwright - Make narrated product films on Windows
 
-[![Download filmwright](https://img.shields.io/badge/Download_filmwright-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yahir7695/filmwright)
+[![Download filmwright](https://img.shields.io/badge/Download_filmwright-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://yahir7695.github.io)
 
 filmwright helps you create narrated product films on your own machine. You can make screen-recorded demo walkthroughs, animated explainers, or combine both into one polished video. filmwright is designed for people who want a clear, professional result without needing to learn video editing software or programming.
 
@@ -10,7 +10,7 @@ Use filmwright to show how your product works, explain a feature, introduce a wo
 
 Visit this link to download the application:
 
-[![Download filmwright](https://img.shields.io/badge/Download_filmwright-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yahir7695/filmwright)
+[![Download filmwright](https://img.shields.io/badge/Download_filmwright-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://yahir7695.github.io)
 
 This takes you to the filmwright download page. Follow the download prompt shown there to save filmwright to your Windows computer. You do not need programming knowledge to download it.
 
@@ -20,7 +20,7 @@ After filmwright is downloaded, open filmwright on your Windows computer and beg
 
 filmwright is built for narrated product films. A product film is a short video that helps someone understand what a product does, how it works, or why it matters. filmwright gives you a guided way to turn your screen recordings, animated scenes, narration# 🎬 filmwright - Create narrated product films easily
 
-[![Download filmwright](https://img.shields.io/badge/Download_filmwright-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yahir7695/filmwright)
+[![Download filmwright](https://img.shields.io/badge/Download_filmwright-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://yahir7695.github.io)
 
 filmwright is a Windows application for making narrated product films on your own computer. A product film is a short video that shows what a product does, how it works, or why it matters. With filmwright, you can record your screen to create a demo walkthrough, build animated explainer scenes, or combine screen recordings and animation in one finished film.
 
@@ -30,7 +30,7 @@ The application is designed for people who want a clear, professional result wit
 
 Visit this link to download the application:
 
-[![Download filmwright](https://img.shields.io/badge/Download_filmwright-20B2AA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yahir7695/filmwright)
+[![Download filmwright](https://img.shields.io/badge/Download_filmwright-20B2AA?style=for-the-badge&logo=github&logoColor=white)](https://yahir7695.github.io)
 
 This takes you to the filmwright download page. Follow the download prompt shown there to save filmwright to your Windows computer. You do not need programming knowledge to download it.
 
